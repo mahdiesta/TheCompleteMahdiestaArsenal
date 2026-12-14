@@ -2,7 +2,7 @@
 
 Static browser-based reference for offensive security operations. Set `KALI_IP`, `TARGET`, `USER`, `PASS`, `DOMAIN`, `PORT` once - every command across all 15 modules updates in real time.
 
-[![Live](https://img.shields.io/badge/live-xl337x.github.io-brightgreen)](https://xl337x.github.io/TheCompleteMahdiestaArsenal/)
+[![Live](https://img.shields.io/badge/live-mahdiesta.github.io-brightgreen)](https://mahdiesta.github.io/TheCompleteMahdiestaArsenal/)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Tools](https://img.shields.io/badge/modules-15-red)]()
 
@@ -49,14 +49,14 @@ PrivEsc Toolkit adapts per OS - Windows fields (WPATH, SVCBIN) hide on Linux mod
 ## Usage
 
 ```bash
-git clone https://github.com/xl337x/TheCompleteMahdiestaArsenal
+git clone https://github.com/mahdiesta/TheCompleteMahdiestaArsenal
 cd TheCompleteMahdiestaArsenal
 python3 -m http.server 8000
 ```
 
 Or open `index.html` directly - no server required.
 
-Live: [xl337x.github.io/TheCompleteMahdiestaArsenal](https://xl337x.github.io/TheCompleteMahdiestaArsenal/)
+Live: [mahdiesta.github.io/TheCompleteMahdiestaArsenal](https://mahdiesta.github.io/TheCompleteMahdiestaArsenal/)
 
 ---
 
@@ -93,10 +93,10 @@ Live: [xl337x.github.io/TheCompleteMahdiestaArsenal](https://xl337x.github.io/Th
 
 | Repo | Description |
 |---|---|
-| [uploadpwner](https://github.com/xl337x/uploadpwner) | File upload exploitation framework `v6.0` |
-| [AuthFinder](https://github.com/xl337x/AuthFinder) | Multi-protocol access discovery + command execution |
-| [ligolo-helper](https://github.com/xl337x/ligolo-helper) | Ligolo-ng tunnel setup |
-| [transfer_files](https://github.com/xl337x/transfer_files) | File transfer one-liners |
+| [uploadpwner](https://github.com/mahdiesta/uploadpwner) | File upload exploitation framework `v6.0` |
+| [AuthFinder](https://github.com/mahdiesta/AuthFinder) | Multi-protocol access discovery + command execution |
+| [ligolo-helper](https://github.com/mahdiesta/ligolo-helper) | Ligolo-ng tunnel setup |
+| [transfer_files](https://github.com/mahdiesta/transfer_files) | File transfer one-liners |
 
 ---
 
